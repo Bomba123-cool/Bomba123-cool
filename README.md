@@ -4,12 +4,12 @@ Welkom op mijn GitHub-profiel! Ik ben een webdeveloper uit Nederland met een pas
 
 ## Over mij
 
-- 🎨 Ik richt me op frontend development met **React**, **Next.js** en **TypeScript**.
-- 🛠️ Voor de backend werk ik met **PHP**, **Laravel** en **MySQL**.
-- 🌱 Ik leer elke dag bij en probeer graag nieuwe technieken en frameworks uit.
-- 💼 Ik sta **open voor werk en stages**.
-- 📍 Nederland
-- 📫 Neem gerust contact op via [LinkedIn](https://www.linkedin.com/in/sasha-parchevskyi-4b35b9338/)!
+-  Ik richt me op frontend development met **React**, **Next.js** en **TypeScript**.
+-  Voor de backend werk ik met **PHP**, **Laravel** en **MySQL**.
+-  Ik leer elke dag bij en probeer graag nieuwe technieken en frameworks uit.
+-  Ik sta **open voor werk en stages**.
+-  Nederland
+-  Neem gerust contact op via [LinkedIn](https://www.linkedin.com/in/sasha-parchevskyi-4b35b9338/)!
 
 ## Tech stack
 
